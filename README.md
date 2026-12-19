@@ -1,10 +1,10 @@
-# Hi, I'm Donghyun Yun
+# Donghyun Yun
 
 Undergraduate in Data Science at **Hanyang University**, working on **reward modeling and LLM alignment**.
 
-- 🔬 Research Intern at **SKI-ML Lab**, Seoul National University (Prof. Jay-Yoon Lee)
-- 🇺🇸 Exchange student at **Miami University** (Spring 2027)
-- 🎯 Interests: Reward Models, AI Alignment, Machine Unlearning, LLM Agents
+- Research Intern at **SKI-ML Lab**, Seoul National University (Prof. Jay-Yoon Lee)
+- Exchange student at **Miami University** (Spring 2027)
+- Interests: Agents, Reward Models, AI Alignment, Machine Unlearning
 
 ## Publications
 - **When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models**
